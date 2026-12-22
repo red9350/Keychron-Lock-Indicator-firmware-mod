@@ -411,7 +411,7 @@ cp -r keychron locklight
 cp /path/to/lock_indicator locklight/
 ```
 
-To combine it with my other firmware mods (OS profile switch and HE calibration guard), put all the `.c` files in
+To combine it with my other firmware mods ([OS profile switch](https://github.com/red9350/Keychron-HE-OS-Switch-Profiles-firmware-mod/tree/main) and [HE calibration guard](https://github.com/red9350/Keychron-HE-Calibration-Guard-firmware-mod/tree/main)), put all the `.c` files in
 one keymap folder and list them in a single `rules.mk` containing:
 
 ```make
