@@ -1,6 +1,6 @@
-# K10 HE Lock Light
+# Keychron Lock Light
 
-Caps Lock / Num Lock key lighting for the **Keychron K10 HE**, built on
+Caps Lock / Num Lock key lighting for **Keychron boards**, built on
 [Keychron's QMK firmware](https://github.com/Keychron/qmk_firmware).
 
 While the computer reports Caps Lock or Num Lock as **on**, the matching key is
